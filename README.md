@@ -3,8 +3,8 @@
 A React app showcasing my favorite movies built using Vite.
 
 ## Links
-- **GitHub Repository:** YOUR_LINK_HERE
-- **Live Deployment:** YOUR_LINK_HERE
+- **GitHub Repository:** https://github.com/ThahaniHussain/favouritemovie.git
+- **Live Deployment:** genuine-tanuki-15ed48.netlify.app
 
 ## Run Locally
 1. Clone the repository  
